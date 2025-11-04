@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="3" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-04T15:13:05 IST" name="ECommerce Automation Suite" finished-at="2025-11-04T15:15:39 IST" duration-ms="154250">
+    <groups>
+    </groups>
+    <test started-at="2025-11-04T15:13:05 IST" name="Login Test" finished-at="2025-11-04T15:15:39 IST" duration-ms="154250">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="loadConfig()[pri:0, instance:tests.LoginTest@45752059]" started-at="2025-11-04T15:13:05 IST" name="loadConfig" finished-at="2025-11-04T15:13:05 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadConfig -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:tests.LoginTest@45752059]" started-at="2025-11-04T15:13:05 IST" name="setUp" finished-at="2025-11-04T15:13:24 IST" duration-ms="19364" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:0, instance:tests.LoginTest@45752059]" started-at="2025-11-04T15:13:24 IST" name="testValidLogin" finished-at="2025-11-04T15:13:30 IST" duration-ms="6159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginTest@45752059]" started-at="2025-11-04T15:13:30 IST" name="tearDown" finished-at="2025-11-04T15:13:30 IST" duration-ms="177" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testValidLogin status=SUCCESS method=LoginTest.testValidLogin()[pri:0, instance:tests.LoginTest@45752059] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:tests.LoginTest@45752059]" started-at="2025-11-04T15:15:39 IST" name="flushReport" finished-at="2025-11-04T15:15:40 IST" duration-ms="625" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.CheckOutTest">
+        <test-method is-config="true" signature="loadConfig()[pri:0, instance:tests.CheckOutTest@6a6cb05c]" started-at="2025-11-04T15:14:04 IST" name="loadConfig" finished-at="2025-11-04T15:14:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadConfig -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:tests.CheckOutTest@6a6cb05c]" started-at="2025-11-04T15:14:04 IST" name="setUp" finished-at="2025-11-04T15:14:21 IST" duration-ms="16067" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="prepareCart()[pri:0, instance:tests.CheckOutTest@6a6cb05c]" started-at="2025-11-04T15:14:21 IST" name="prepareCart" finished-at="2025-11-04T15:14:39 IST" duration-ms="18147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prepareCart -->
+        <test-method signature="testCheckoutFunction()[pri:0, instance:tests.CheckOutTest@6a6cb05c]" started-at="2025-11-04T15:14:39 IST" name="testCheckoutFunction" finished-at="2025-11-04T15:15:02 IST" duration-ms="23547" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutFunction -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.CheckOutTest@6a6cb05c]" started-at="2025-11-04T15:15:02 IST" name="tearDown" finished-at="2025-11-04T15:15:02 IST" duration-ms="223" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCheckoutFunction status=SUCCESS method=CheckOutTest.testCheckoutFunction()[pri:0, instance:tests.CheckOutTest@6a6cb05c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CheckOutTest -->
+      <class name="tests.AddToCartTest">
+        <test-method is-config="true" signature="loadConfig()[pri:0, instance:tests.AddToCartTest@702657cc]" started-at="2025-11-04T15:13:30 IST" name="loadConfig" finished-at="2025-11-04T15:13:30 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadConfig -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:tests.AddToCartTest@702657cc]" started-at="2025-11-04T15:13:30 IST" name="setUp" finished-at="2025-11-04T15:13:51 IST" duration-ms="20266" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddItemToCart()[pri:0, instance:tests.AddToCartTest@702657cc]" started-at="2025-11-04T15:13:51 IST" name="testAddItemToCart" finished-at="2025-11-04T15:14:04 IST" duration-ms="13673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddItemToCart -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.AddToCartTest@702657cc]" started-at="2025-11-04T15:14:04 IST" name="tearDown" finished-at="2025-11-04T15:14:04 IST" duration-ms="116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testAddItemToCart status=SUCCESS method=AddToCartTest.testAddItemToCart()[pri:0, instance:tests.AddToCartTest@702657cc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.AddToCartTest -->
+      <class name="tests.OrderVerificationTest">
+        <test-method is-config="true" signature="loadConfig()[pri:0, instance:tests.OrderVerificationTest@662ac478]" started-at="2025-11-04T15:15:02 IST" name="loadConfig" finished-at="2025-11-04T15:15:02 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadConfig -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:tests.OrderVerificationTest@662ac478]" started-at="2025-11-04T15:15:02 IST" name="setUp" finished-at="2025-11-04T15:15:18 IST" duration-ms="15239" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLatestOrder()[pri:0, instance:tests.OrderVerificationTest@662ac478]" started-at="2025-11-04T15:15:18 IST" name="testLatestOrder" finished-at="2025-11-04T15:15:38 IST" duration-ms="20587" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Order ID from checkout does not match the latest order expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Order ID from checkout does not match the latest order expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.OrderVerificationTest.testLatestOrder(OrderVerificationTest.java:52)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLatestOrder -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.OrderVerificationTest@662ac478]" started-at="2025-11-04T15:15:38 IST" name="tearDown" finished-at="2025-11-04T15:15:39 IST" duration-ms="512" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testLatestOrder status=FAILURE method=OrderVerificationTest.testLatestOrder()[pri:0, instance:tests.OrderVerificationTest@662ac478] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.OrderVerificationTest -->
+    </test> <!-- Login Test -->
+  </suite> <!-- ECommerce Automation Suite -->
+</testng-results>
